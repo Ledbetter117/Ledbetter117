@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="Galen Coulter-Ledbetter: Emergency RN, Paramedic, Clinical AI Evaluation and Bedside Workflow Software">
+  <defs>
+    <linearGradient id="estate-warm-dark-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1b15" />
+      <stop offset="100%" stop-color="#241c14" />
+    </linearGradient>
+  </defs>
+  <!-- Warm Forest-Green & Espresso-Walnut Estate + Cool Midnight-Slate Plate: zero rainbow top bar -->
+  <rect x="0.75" y="0.75" width="878.5" height="182.5" rx="10" fill="url(#estate-warm-dark-bg)" stroke="#3f3528" stroke-width="1.5" />
+  <rect x="14" y="50" width="3" height="58" rx="1.5" fill="#cfa968" opacity="0.90" />
+  <path d="M 12 24 L 12 12 L 24 12" fill="none" stroke="#b89860" stroke-width="1.4" opacity="0.76" />
+  <path d="M 856 12 L 868 12 L 868 24" fill="none" stroke="#b89860" stroke-width="1.4" opacity="0.76" />
+  <path d="M 12 160 L 12 172 L 24 172" fill="none" stroke="#b89860" stroke-width="1.4" opacity="0.76" />
+  <path d="M 856 172 L 868 172 L 868 160" fill="none" stroke="#b89860" stroke-width="1.4" opacity="0.76" />
+
+  <text x="28" y="36" fill="#8ebfe4" font-size="11.5" font-weight="700" letter-spacing="1.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">GALEN COULTER-LEDBETTER · @LEDBETTER117</text>
+  <text x="28" y="72" fill="#f5ead1" font-size="23" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Emergency RN &amp; Paramedic</text>
+  <text x="28" y="100" fill="#e8dfc9" font-size="19.5" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Clinical AI Evaluation &amp; Workflow</text>
+  <text x="28" y="128" fill="#bdc7b7" font-size="13" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Frontline Clinical Operations · Deterministic Testing · Local Lab</text>
+  <text x="28" y="156" fill="#d8b77b" font-size="11" font-weight="700" letter-spacing="0.3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MULTI-EHR: EPIC · CERNER / MHS GENESIS · MEDITECH · CPSI</text>
+
+  <!-- Cool midnight-slate telemetry plate (starts x=556, width=298) -->
+  <g transform="translate(556, 22)">
+    <rect x="0" y="0" width="298" height="140" rx="8" fill="#121a20" stroke="#2c3e4d" stroke-width="1.2" />
+    <line x1="16" y1="48" x2="282" y2="48" stroke="#23323e" stroke-width="1" />
+    <line x1="16" y1="93" x2="282" y2="93" stroke="#23323e" stroke-width="1" />
+    <text x="16" y="32" fill="#d8b77b" font-size="12" font-weight="700" letter-spacing="0.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">10+ HOSPITALS · 5 STATES</text>
+    <text x="16" y="75" fill="#f5ead1" font-size="12.2" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">DHA TIER 3 TCCC · 500+ TRAINED</text>
+    <text x="16" y="119" fill="#bdc7b7" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">RN (NLC) · PARAMEDIC · TP-C · WP-C</text>
+  </g>
+</svg>
