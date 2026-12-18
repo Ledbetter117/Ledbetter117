@@ -1,18 +1,17 @@
 {
   "schema": "public-release-review/2",
   "verdict": "accepted_with_documented_limits",
-  "reviewed_at": "2026-11-03",
+  "reviewed_at": "2026-12-18",
   "guard_version": "PRG-r2",
   "reviewers": [
-    "Codex lead substantive review with separate Codex producer and engineering review contexts; same model family, not a blinded human or clinical board."
+    "Founder-authorized 8-Seat Colour Team Review (6 blind seats WHITE..BLUE, unblinded PURPLE, unblinded BLACK last) plus Profile Pitch Studio v2.0.0 8/8 Tier-1 PRG-r2 guard and cross-surface sync (0 alerts); separate verification contexts, not an external human audit board."
   ],
-  "review_scope": "Completed synthetic/model-reference edition, exact new data/code/documents, public claims and execution paths; inherited security limits remain explicit.",
+  "review_scope": "Wave-1A 4-repo GitHub Profile R8 README.md and Warm Estate-Slate banner-v2-{dark,light}.svg assets (zero held-repo links, zero dead Penlight links, zero OPSEC clearance tokens, zero license expiration dates).",
   "limitations": [
-    "Simulation only; no human study, clinical ratification, staffing safety or labor saving was measured.",
-    "Model failures and invalid observations are retained; no inference of general model competence.",
-    "Constructed reference and detector were AI-assisted; separate implementations and independent code review are not independent human truth.",
-    "Security scanning is bounded evidence, not a zero-risk guarantee. Historical tags and prior scoped security findings remain preserved.",
-    "The original human-study endpoints are future work outside the founder-authorized simulation edition."
+    "Linked evaluation suites (ed-availability-intake-eval and ed-roster-gap-lab) are synthetic simulation studies; no human clinical trial or live staffing safety impact was measured.",
+    "Penlight remains private pending Founder demo-card review and is referenced without a public repository link.",
+    "Working manuscripts are explicitly labeled preprint pending and are not claimed as peer-reviewed or published.",
+    "Security scanning and automated release guards are bounded verification evidence, not a zero-risk guarantee."
   ],
   "integrity_manifests": [],
   "font_source_reviews": {},
@@ -20,8 +19,10 @@
     ".github/dependabot.yml": "efe35b04741cc513b7fecc935d603508aff876b23c82979b0a3300f299c3ea37",
     ".github/workflows/public-release-guard.yml": "94bb6025416539fa9ae2fc377382fdd05a63ffe2cb4305bdeb1476f6114d76da",
     "PUBLIC-RELEASE-POLICY.md": "0db1944376b50dd993c6a72584123ac09bf120f638b71b7315a10485d6847bfe",
-    "README.md": "d305e79df98ebe9b85dbd3cdda5c19fdd5aa76621670e7a1009fd2fcb4ab1ddb",
+    "README.md": "21a1e84efa47667040191b7b8a0f6a7e8440ef40e9ac16ea94a80eb9c4e25e41",
     "SECURITY.md": "2aa4ceef03cfaabe31b22689926e4923202dfbf492955313c74370cb1d923105",
+    "assets/banner-v2-dark.svg": "46ecf9e1645b5bb5fd7dc5ddeaf6970863b57517e4466bb266cb4d034e28bb15",
+    "assets/banner-v2-light.svg": "592bc91fea472571344f533266dc868049d14e59494ef964cad8996a80509c94",
     "requirements-guard.txt": "2db6ea2d51e5271dca4b8e361b4e348ca9fc29e7ea31f7c645686e04d5109ade",
     "tools/gitleaks.toml": "7c92822065b1b9498d695a4f8e94dc69b6d312fef0d78301c41feceb63a8311c",
     "tools/public_release_guard.py": "7a206d1f81f677681f4cc8b408a57997578ef8f601370f25b29637f99076f7cc",
@@ -30,7 +31,7 @@
     "tools/test_scan_secret_history.py": "145f76faa92e5b450380d8698d45fa7def6f67decda5949d8b481cfa0e671ea5"
   },
   "substantive_review": {
-    "report_sha256": "4af1e2c59d4505921b98d7403ec3a260cfec602cc2673966138c2d165e4bb266",
-    "arrangement": "Disclosed functional Colour review; Black last, separate engineering checks, same model family."
+    "report_sha256": "01c1dc20a9be75c158ee05aa538a28854b41c540bf66b7218037cedb7af794eb",
+    "arrangement": "8-Seat Colour Team Review (WHITE..BLACK, BLACK last) + Profile Pitch Studio PRG-r2 Tier-1 (8/8 PASS) + Founder Option-A sign-off."
   }
 }
