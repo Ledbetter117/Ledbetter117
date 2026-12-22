@@ -1,12 +1,12 @@
 {
   "schema": "public-release-review/2",
   "verdict": "accepted_with_documented_limits",
-  "reviewed_at": "2026-12-18",
+  "reviewed_at": "2026-12-22",
   "guard_version": "PRG-r2",
   "reviewers": [
     "Founder-authorized 8-Seat Colour Team Review (6 blind seats WHITE..BLUE, unblinded PURPLE, unblinded BLACK last) plus Profile Pitch Studio v2.0.0 8/8 Tier-1 PRG-r2 guard and cross-surface sync (0 alerts); separate verification contexts, not an external human audit board."
   ],
-  "review_scope": "Wave-1A 4-repo GitHub Profile R8 README.md and Warm Estate-Slate banner-v2-{dark,light}.svg assets (zero held-repo links, zero dead Penlight links, zero OPSEC clearance tokens, zero license expiration dates).",
+  "review_scope": "Wave-1A 4-repo GitHub Profile R8 README.md (2026-12-22 opening prose polish, LotusPay 1-scan QR iPhone Safari PWA install link, consolidated footer provenance disclosure, and byte-locked Profile Pitch Studio v2.0.0 8/8 Tier-1 PRG-r2 sync) and Warm Estate-Slate banner-v2-{dark,light}.svg assets.",
   "limitations": [
     "Linked evaluation suites (ed-availability-intake-eval and ed-roster-gap-lab) are synthetic simulation studies; no human clinical trial or live staffing safety impact was measured.",
     "Penlight remains private pending Founder demo-card review and is referenced without a public repository link.",
@@ -19,7 +19,7 @@
     ".github/dependabot.yml": "efe35b04741cc513b7fecc935d603508aff876b23c82979b0a3300f299c3ea37",
     ".github/workflows/public-release-guard.yml": "94bb6025416539fa9ae2fc377382fdd05a63ffe2cb4305bdeb1476f6114d76da",
     "PUBLIC-RELEASE-POLICY.md": "0db1944376b50dd993c6a72584123ac09bf120f638b71b7315a10485d6847bfe",
-    "README.md": "21a1e84efa47667040191b7b8a0f6a7e8440ef40e9ac16ea94a80eb9c4e25e41",
+    "README.md": "0dca18e74f61126352327834ad857f12ae245d511b4741778f306f75ea04720a",
     "SECURITY.md": "2aa4ceef03cfaabe31b22689926e4923202dfbf492955313c74370cb1d923105",
     "assets/banner-v2-dark.svg": "46ecf9e1645b5bb5fd7dc5ddeaf6970863b57517e4466bb266cb4d034e28bb15",
     "assets/banner-v2-light.svg": "592bc91fea472571344f533266dc868049d14e59494ef964cad8996a80509c94",
